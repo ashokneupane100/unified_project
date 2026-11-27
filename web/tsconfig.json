@@ -1,0 +1,41 @@
+{
+  "extends": "../shared/tsconfig/nextjs.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "paths": {
+      "@/*": ["./*"],
+      "@onlinehome/db": ["../shared/db/src/index.ts"],
+      "@onlinehome/db/*": ["../shared/db/src/*"],
+      "@onlinehome/schemas": ["../shared/schemas/src/index.ts"],
+      "@onlinehome/i18n": ["../shared/i18n/src/index.ts"],
+      "@onlinehome/core": ["../shared/core/src/index.ts"],
+      "@onlinehome/api-client": ["../shared/api-client/src/index.ts"],
+      "@shared/*": ["../shared/*"]
+    },
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictPropertyInitialization": true
+  },
+  "include": [
+    "next-env.d.ts",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.js",
+    "**/*.jsx",
+    "../shared/db/src/**/*.ts",
+    "../shared/schemas/src/**/*.ts",
+    "../shared/i18n/src/**/*.ts",
+    "../shared/core/src/**/*.ts",
+    "../shared/api-client/src/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    ".next",
+    ".open-next",
+    "supabase/functions"
+  ]
+}

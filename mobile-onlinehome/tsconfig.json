@@ -1,0 +1,26 @@
+{
+  "extends": "../shared/tsconfig/expo.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./*"],
+      "@onlinehome/schemas": ["../shared/schemas/src/index.ts"],
+      "@onlinehome/i18n": ["../shared/i18n/src/index.ts"],
+      "@onlinehome/api-client": ["../shared/api-client/src/index.ts"],
+      "@onlinehome/mobile-ui": ["../shared/mobile-ui/src/index.ts"],
+      "@onlinehome/mobile-features": ["../shared/mobile-features/src/index.ts"],
+      "@shared/*": ["../shared/*"]
+    }
+  },
+  "include": [
+    "app/**/*.ts",
+    "app/**/*.tsx",
+    "app.config.ts",
+    "../shared/schemas/src/**/*.ts",
+    "../shared/i18n/src/**/*.ts",
+    "../shared/api-client/src/**/*.ts",
+    "../shared/mobile-ui/src/**/*.ts",
+    "../shared/mobile-ui/src/**/*.tsx",
+    "../shared/mobile-features/src/**/*.ts",
+    "../shared/mobile-features/src/**/*.tsx"
+  ]
+}
